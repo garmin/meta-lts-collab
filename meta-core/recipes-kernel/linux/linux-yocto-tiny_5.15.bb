@@ -8,7 +8,7 @@ require recipes-kernel/linux/linux-yocto.inc
 # nooelint: oelint.file.requirenotfound
 require recipes-kernel/linux/cve-exclusion_5.15.inc
 
-LINUX_VERSION ?= "5.15.211"
+LINUX_VERSION ?= "5.15.225"
 LIC_FILES_CHKSUM = "file://COPYING;md5=6bc538ed5bd9a7fc9398086aedcd7e46"
 
 DEPENDS += "${@bb.utils.contains('ARCH', 'x86', 'elfutils-native', '', d)}"
@@ -17,8 +17,8 @@ DEPENDS += "openssl-native util-linux-native"
 KMETA = "kernel-meta"
 KCONF_BSP_AUDIT_LEVEL = "2"
 
-SRCREV_machine ?= "79899f86224c7a024d144ffe6b66edbc0b7fe122"
-SRCREV_meta ?= "73e7c4ea36642d31ee39ec35ab6b5cf55f139ed1"
+SRCREV_machine ?= "be77680b24c51676d7aab305edf059bafb2ced83"
+SRCREV_meta ?= "cd6f93fbef125e69314f4f4ea9ca37b85da78246"
 
 PV = "${LINUX_VERSION}+git${SRCPV}"
 
