@@ -62,6 +62,7 @@ SRC_URI_append = " \
     file://CVE-2026-0865-0002.patch \
     file://CVE-2026-3644-pre.patch \
     file://CVE-2026-3644.patch \
+    file://CVE-2026-2297.patch \
 "
 
 SRC_URI[sha256sum] = "6fb89a7124201c61125c0ab4cf7f6894df339a40c02833bfd28ab4d7691fafb4"
