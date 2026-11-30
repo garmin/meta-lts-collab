@@ -83,6 +83,8 @@ CVE_CHECK_WHITELIST += "CVE-2020-15523 CVE-2022-26488"
 CVE_CHECK_WHITELIST += "CVE-2015-20107"
 # Not an issue, in fact expected behaviour
 CVE_CHECK_WHITELIST += "CVE-2023-36632"
+# not-applicable-platform: Issue only applies on Windows
+CVE_CHECK_WHITELIST += "CVE-2026-3087"
 
 PYTHON_MAJMIN = "3.8"
 
