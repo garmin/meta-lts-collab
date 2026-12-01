@@ -16,17 +16,17 @@ KBRANCH:qemux86 ?= "v5.15/standard/base"
 KBRANCH:qemux86-64 ?= "v5.15/standard/base"
 KBRANCH:qemumips64 ?= "v5.15/standard/mti-malta64"
 
-SRCREV_machine:qemuarm ?= "da60e1f132b1a0a3dbcbf6ae5c4fe23ebe1d5524"
-SRCREV_machine:qemuarm64 ?= "e3ab4c73da88d36e404b7dfc1d64ba2342036b97"
-SRCREV_machine:qemumips ?= "3b284cd01a6f211fa4637f54faddb93bf4bccf2b"
-SRCREV_machine:qemuppc ?= "57a955956279c3d61a28a2d8317418577935f7c7"
-SRCREV_machine:qemuriscv64 ?= "18e4624f98c9b6be454ec3081fd2d9344f607393"
-SRCREV_machine:qemuriscv32 ?= "18e4624f98c9b6be454ec3081fd2d9344f607393"
-SRCREV_machine:qemux86 ?= "18e4624f98c9b6be454ec3081fd2d9344f607393"
-SRCREV_machine:qemux86-64 ?= "18e4624f98c9b6be454ec3081fd2d9344f607393"
-SRCREV_machine:qemumips64 ?= "e65770335eb7badc2db9212ae90afc029a5ffdba"
-SRCREV_machine ?= "18e4624f98c9b6be454ec3081fd2d9344f607393"
-SRCREV_meta ?= "73e7c4ea36642d31ee39ec35ab6b5cf55f139ed1"
+SRCREV_machine:qemuarm ?= "4ebc42dbdb1bf1654f648e8220f29122fc6eb26a"
+SRCREV_machine:qemuarm64 ?= "459ebdae66ffc3527ef9cc457930e9b621b190b4"
+SRCREV_machine:qemumips ?= "cc7f5cdb88803ba90c28e24e76e57deba0e9b2b9"
+SRCREV_machine:qemuppc ?= "f73bb3bdc83e2c0bdb61161f42bd673d50e1c8fb"
+SRCREV_machine:qemuriscv64 ?= "aec0bf086d9b5bb7f28e1cd6bc61fdf19c298181"
+SRCREV_machine:qemuriscv32 ?= "aec0bf086d9b5bb7f28e1cd6bc61fdf19c298181"
+SRCREV_machine:qemux86 ?= "aec0bf086d9b5bb7f28e1cd6bc61fdf19c298181"
+SRCREV_machine:qemux86-64 ?= "aec0bf086d9b5bb7f28e1cd6bc61fdf19c298181"
+SRCREV_machine:qemumips64 ?= "0dd6a97e2e3a33ef13aa008dc12e6a865761ceb1"
+SRCREV_machine ?= "aec0bf086d9b5bb7f28e1cd6bc61fdf19c298181"
+SRCREV_meta ?= "cd6f93fbef125e69314f4f4ea9ca37b85da78246"
 
 # set your preferred provider of linux-yocto to 'linux-yocto-upstream', and you'll
 # get the <version>/base branch, which is pure upstream -stable, and the same
@@ -41,7 +41,7 @@ SRC_URI = "git://git.yoctoproject.org/linux-yocto.git;protocol=https;name=machin
            git://git.yoctoproject.org/yocto-kernel-cache;protocol=https;type=kmeta;name=meta;branch=yocto-5.15;destsuffix=${KMETA}"
 
 LIC_FILES_CHKSUM = "file://COPYING;md5=6bc538ed5bd9a7fc9398086aedcd7e46"
-LINUX_VERSION ?= "5.15.211"
+LINUX_VERSION ?= "5.15.225"
 
 DEPENDS += "${@bb.utils.contains('ARCH', 'x86', 'elfutils-native', '', d)}"
 DEPENDS += "openssl-native util-linux-native"
