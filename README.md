@@ -45,12 +45,20 @@ Additional maintainers help review and merge changes; see
 [`.github/CODEOWNERS`](.github/CODEOWNERS) for the current list. Support from experienced Yocto
 Project contributors is welcome.
 
-Contributions should follow the [Yocto Project Contributor Guide][yp-contrib].
+Contributions should follow the [Yocto Project Contributor Guide][yp-contrib] and
+the [AI-Assisted Contribution Policy][ai-assisted-contribution-policy].
 
 ### Patch file metadata
 
 The subsections below supplement the [Yocto Project Contributor Guide][yp-contrib] with
 meta-lts-collab-specific expectations for patch files added to the layer.
+
+### Transparency
+
+Contributors need to disclose where they have used AI-generated output in their submissions to
+the project. Incidental or trivial use of AI-generated output within an otherwise human authored
+submission doesn’t require disclosure - but if in doubt, err on the side of disclosing the use
+of AI tools.
 
 #### Signing off patches
 
@@ -61,6 +69,27 @@ This applies even when the patch was sourced from a newer Yocto version and alre
 a `Signed-off-by:` line from its original author. Adding the patch file to meta-lts-collab is
 itself a contribution, so whoever imports it must sign it off to satisfy the
 [Developer Certificate of Origin](https://developercertificate.org/).
+
+The Signed-off-by tag must never be added by an AI-agent.
+
+Where AI-generated code is contributed to the project, commit messages must include the
+AI-Generated tag identifying the AI tool or framework and the specific AI model used.
+We encourage contributors to be as specific as they can be.
+For example:
+
+```
+AI-Generated: Claude Code, Opus 5.0
+```
+
+Or:
+```
+AI-Generated: Copilot, GPT-5.5
+```
+
+Note that this policy applies where commit messages are AI-generated as well as where the code
+change itself is AI-generated.
+Where a patch is a mix of human authored and AI-generated content, it may be helpful to briefly
+explain which parts are tool generated in addition to using the AI-Generated tag.
 
 #### `Origin:` tag
 
@@ -252,3 +281,4 @@ bitbake-layers add-layer meta-lts-collab
 ```
 
 [yp-contrib]: https://docs.yoctoproject.org/contributor-guide/index.html
+[ai-assisted-contribution-policy]: https://docs.yoctoproject.org/contributor-guide/ai-assisted-contribution-policy.html
