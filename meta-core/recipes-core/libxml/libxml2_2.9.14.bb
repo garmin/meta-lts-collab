@@ -52,6 +52,14 @@ SRC_URI += "\
            file://CVE-2026-0992-01.patch \
            file://CVE-2026-0992-02.patch \
            file://CVE-2026-0992-03.patch \
+           file://CVE-2026-6653.patch \
+           file://CVE-2026-86137.patch \
+           file://CVE-2026-86138.patch \
+           file://CVE-2026-86140.patch \
+           file://CVE-2026-86141.patch \
+           file://CVE-2026-86142.patch \
+           file://CVE-2026-86143.patch \
+           file://CVE-2026-86144.patch \
 "
 
 SRC_URI[archive.sha256sum] = "60d74a257d1ccec0475e749cba2f21559e48139efba6ff28224357c7c798dfee"
@@ -62,6 +70,12 @@ BINCONFIG = "${bindir}/xml2-config"
 # Fixed since 2.9.11 via
 # https://gitlab.gnome.org/GNOME/libxml2/-/commit/c1ba6f54d32b707ca6d91cb3257ce9de82876b6f
 CVE_CHECK_WHITELIST += "CVE-2016-3709"
+
+# The source already contains the equivalent zero-length
+# guard required for the xmlURIEscapeStr integer-overflow issue.
+# https://github.com/GNOME/libxml2/blob/v2.9.14/uri.c#L1689-L1690
+# fixed-version: xmlURIEscapeStr returns NULL when xmlStrlen returns zero
+CVE_CHECK_WHITELIST += "CVE-2026-86139"
 
 PACKAGECONFIG ??= "python \
     ${@bb.utils.filter('DISTRO_FEATURES', 'ipv6', d)} \
