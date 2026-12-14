@@ -1,4 +1,4 @@
-oelint-adv==9.14.1
-ruff==0.17.6
+oelint-adv==9.14.2
+ruff==0.17.7
 yamllint==1.38.0
 zizmor==1.33.1
